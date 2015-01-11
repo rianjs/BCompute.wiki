@@ -1,17 +1,18 @@
 ## Near-term roadmap
 ### NucleotideSequences should be able to:
-* Tell me what symbols are allowed, given the alphabet I specified
-* Tell me the GeneticCode that was used when I created the sequence
-* Tell me what the Translation rules are (governed by the GeneticCode)
-* Convert from one nucleotide sequence type to another (RNA -> DNA, DNA -> RNA)
-* Give me the count for the specified Nucleotide, provided the Nucleotide I've asked for is in the set of allowed Nucleotides
-* Give me the nucleotide sequence as a string
-* Give me the GcContent as a percentage to five decimal places
-* Give me the Nucleotides that were used to compute the GcContent, which is based on the Alphabet I specified
-* Calculate the Hamming distance between this nucleotide sequence, and another nucleotide sequence of the same type
-* Provide the complement as a DnaSequence or RnaSequence (whatever my current type is)
-* Provide the reverse complement as a DnaSequence or RnaSequence
-* Tell me if one sequence is the same as another
+In INucleotideSequence.cs
+* ~~Tell me what symbols are allowed, given the alphabet I specified~~
+* ~~Tell me the GeneticCode that was used when I created the sequence~~
+* ~~Tell me what the Translation rules are (governed by the GeneticCode)~~
+* ~~Transcribe from one nucleotide sequence type to another (RnaSequence to DnaSequence, DnaSequence to RnaSequence)~~
+* ~~Give me the count for the specified Nucleotide, provided the Nucleotide I've asked for is in the set of allowed Nucleotides~~
+* ~~Give me the nucleotide sequence as a string~~
+* ~~Give me the GcContent as a percentage to five decimal places~~
+* ~~Give me the Nucleotides that were used to compute the GcContent, which is based on the Alphabet I specified~~
+* ~~Calculate the Hamming distance between this nucleotide sequence, and another nucleotide sequence of the same type~~
+* ~~Provide the complement as a DnaSequence or RnaSequence (whatever my current type is)~~
+* ~~Provide the reverse complement as a DnaSequence or RnaSequence~~
+* ~~Tell me if one sequence is the same as another~~
 
 #### Constructor parameters:
 * Alphabet type: validate that the nucleotide alphabet matches the nucleotide type
