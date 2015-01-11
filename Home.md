@@ -20,10 +20,16 @@ In INucleotideSequence.cs
 * String representation of the sequence: validate that there are no symbols that aren't in the allowed set
 
 ### NucleotideAlphabet
-This should probably be an object contained within an instance of a NucleotideSequence object
-* Provide the AllowedSymbols on demand, given the AlphabetType I specified, provided I give it a valid NucleotideAlphabet
-* Provide the TranscriptionTable on demand
-* Provide the ComplementTable on demand, given the GeneticCode and AlphabetType, provided I give it a valid AlphabetType
+Should be a NucleotideAlphabet object that's contained within a NucleotideSequence object.
+
+INucleotideAlphabet.cs:
+* ~~Provide the GeneticCode that's governing the AllowedSymbols, TranscriptionTable, etc.~~
+* ~~Provide the AllowedSymbols on demand, which is governed by the AlphabetType I specified, provided I give it a valid NucleotideAlphabet~~
+* ~~Provide the ComplementTable on demand, which is governed by the AlphabetType I have specified~~
+* ~~Provide the TranscriptionTable on demand, which provides a mapping of DNA nucleotides to RNA nucleotides, and vice versa~~
+* ~~Provide the TranslationTable on demand which provides triplet mappings to amino acids, which is governed by both the GeneticCode and the AlphabetType I specified (DNA triplets will be different than RNA triplets, but both will be computed based on what the GeneticCode is.)~~
+* ~~Provide a set of the GcContent symbols that are used in the GC content computation, which is governed by the AlphabetType that is provided~~
+
 
 ####Constructor parameters:
 * GeneticCode
