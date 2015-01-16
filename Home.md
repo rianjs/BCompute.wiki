@@ -9,7 +9,7 @@
 #### Constructor parameters:
 * ~~Alphabet type: validate that the protein alphabet matches a protein alphabet type~~
 * ~~GeneticCode~~
-* ~~String representation of the sequence~~: validate that there are no symbols that aren't in the allowed set
+* ~~String representation of the sequence: validate that there are no symbols that aren't in the allowed set~~
 
 ### ProteinAlphabet should
 This should probably be an object contained within an instance of a ProteinSequence object
